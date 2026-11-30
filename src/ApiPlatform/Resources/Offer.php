@@ -137,6 +137,25 @@ class Offer
     ])]
     public array $items = [];
 
+    /**
+     * Osoba sklepu, która prowadzi ofertę: kontakt z modułu `quince_contacts`,
+     * wybrany przy wystawieniu (ekspert produktów o największej łącznej
+     * wartości netto w ofercie). `contactId` (`0` = brak: sklep bez modułu
+     * kontaktów albo oferta sprzed wersji 0.6.0 bez przypisania), `name`,
+     * `email` (adres kontaktu sklepu; po nim CEP przypisuje ofertę pracownikowi).
+     *
+     * @var array{contactId:int,name:string,email:string}
+     */
+    #[ApiProperty(openapiContext: [
+        'type' => 'object',
+        'properties' => [
+            'contactId' => ['type' => 'integer'],
+            'name' => ['type' => 'string'],
+            'email' => ['type' => 'string'],
+        ],
+    ])]
+    public array $expert = ['contactId' => 0, 'name' => '', 'email' => ''];
+
     public float $totalNet = 0.0;
 
     public float $totalGross = 0.0;

@@ -4,6 +4,26 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.0] - 2026-11-30
+
+### Added
+
+- **The quote's expert.** With Quince Contacts installed, every quote is assigned one
+  contact person when it is issued. Each item has the expert of its product, the same
+  one the product page shows (default category or a category above it, otherwise the
+  shop's default person). The quote goes to the expert whose products add up to the
+  highest net value in it; on a tie, to the one whose product comes first. The person
+  is saved with the quote (`id_contact`), so later changes to category assignments do
+  not move it.
+- Admin API: `expert` on a quote (`contactId`, `name`, `email`), so an outside system
+  (CEP) can assign the quote to the right employee. `contactId` is `0` for quotes
+  issued before 0.6.0.
+
+### Changed
+
+- The PDF and the email show the quote's expert instead of the first active contact
+  person. Quotes issued before 0.6.0 keep showing the first active person.
+
 ## [0.5.1] - 2026-11-25
 
 ### Fixed

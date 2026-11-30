@@ -97,6 +97,10 @@ final class OfferMaker
             // a dziennik ma mówić, jak dokument wyglądał w dniu wystawienia.
             'domain_email' => (new PartnerLogos())->isPartner($klient['email']) ? 1 : 0,
             'newsletter' => $klient['newsletter'] ? 1 : 0,
+            // Osoba z modułu kontaktów, która prowadzi ofertę (wybór opisany
+            // w `OfferExpert`). Zapisana teraz, bo przypisania kategorii się
+            // zmieniają, a oferta ma zostać u tej samej osoby.
+            'id_contact' => (new OfferExpert())->choose($pozycje, $idLang, $idShop),
             'ip' => (string) Tools::getRemoteAddr(),
             'date_add' => date('Y-m-d H:i:s'),
         ];

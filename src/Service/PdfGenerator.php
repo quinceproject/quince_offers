@@ -355,7 +355,7 @@ final class PdfGenerator
     private function contactBlock(array $oferta): string
     {
         $idLang = (int) $oferta['id_lang'];
-        $osoba = $this->expert($idLang);
+        $osoba = $this->expert((int) ($oferta['id_contact'] ?? 0), $idLang);
 
         $dane = $osoba === null
             ? '<b>' . $this->e((string) Configuration::get('PS_SHOP_NAME')) . '</b><br>'
@@ -539,36 +539,31 @@ final class PdfGenerator
     }
 
     /**
-     * Osoba do kontaktu z modułu kontaktów.
+     * Osoba do kontaktu: ekspert zapisany przy ofercie (`OfferExpert`), ta
+     * sama co w mailu.
      *
      * @return array{name:string,job:string,phone:string,email:string}|null
      */
-    private function expert(int $idLang): ?array
+    private function expert(int $idContactOferty, int $idLang): ?array
     {
-        $modul = \Module::getInstanceByName('quince_contacts');
+        $osoba = (new OfferExpert())->person($idContactOferty, $idLang);
 
-        if (!$modul || !$modul->active || !class_exists(\Quince\Contacts\Settings\People::class)) {
+        if ($osoba === null) {
             return null;
         }
 
-        foreach ((new \Quince\Contacts\Settings\People())->all($idLang) as $osoba) {
-            if (!empty($osoba['active'])) {
-                $idContact = (int) ($osoba['id_contact'] ?? 0);
+        $idContact = (int) ($osoba['id_contact'] ?? 0);
 
-                // Stanowisko przychodzi po językach (`job_titles`). Wcześniej
-                // czytaliśmy nieistniejące `job_title` i `phone`, więc PDF
-                // pokazywał samo imię i adres, choć dane były wpisane.
-                return [
-                    'name' => (string) ($osoba['name'] ?? ''),
-                    'job' => (string) ($osoba['job_titles'][$idLang] ?? ''),
-                    'phone' => $this->expertPhone($idContact),
-                    'email' => (string) ($osoba['email'] ?? ''),
-                    'photo' => $this->expertPhoto((string) ($osoba['photo'] ?? '')),
-                ];
-            }
-        }
-
-        return null;
+        // Stanowisko przychodzi po językach (`job_titles`). Wcześniej
+        // czytaliśmy nieistniejące `job_title` i `phone`, więc PDF
+        // pokazywał samo imię i adres, choć dane były wpisane.
+        return [
+            'name' => (string) ($osoba['name'] ?? ''),
+            'job' => (string) ($osoba['job_titles'][$idLang] ?? ''),
+            'phone' => $this->expertPhone($idContact),
+            'email' => (string) ($osoba['email'] ?? ''),
+            'photo' => $this->expertPhoto((string) ($osoba['photo'] ?? '')),
+        ];
     }
 
     /**

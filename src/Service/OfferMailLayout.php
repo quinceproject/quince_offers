@@ -87,7 +87,7 @@ final class OfferMailLayout
             '{items_table}' => $this->items($oferta['items'] ?? [], $waluta, (float) $oferta['total_net'], (float) $oferta['total_gross']),
             '{pdf_button}' => $adresPdf === '' ? '' : $this->block($this->button($this->trans('Download the offer (PDF)'), $adresPdf, $glowny, $naglowki), '32px 0 12px')
                 . $this->block($this->e($this->trans('The full offer in PDF is also attached to this message.')), '0', 'font-size:13px;line-height:20px;color:' . self::MUTED),
-            '{expert_card}' => $this->expertCard(),
+            '{expert_card}' => $this->expertCard((int) ($oferta['id_contact'] ?? 0)),
         ];
     }
 
@@ -163,25 +163,12 @@ final class OfferMailLayout
     }
 
     /**
-     * Osoba do kontaktu: ta sama co w PDF oferty, czyli pierwsza aktywna
-     * z listy modułu kontaktów. Bez modułu blok znika.
+     * Osoba do kontaktu: ta sama co w PDF oferty, czyli ekspert zapisany przy
+     * ofercie (`OfferExpert`). Bez modułu kontaktów blok znika.
      */
-    private function expertCard(): string
+    private function expertCard(int $idContactOferty): string
     {
-        $modul = \Module::getInstanceByName('quince_contacts');
-
-        if (!$modul || !$modul->active || !class_exists(\Quince\Contacts\Settings\People::class)) {
-            return '';
-        }
-
-        $osoba = null;
-
-        foreach ((new \Quince\Contacts\Settings\People())->all($this->idLang) as $wiersz) {
-            if (!empty($wiersz['active'])) {
-                $osoba = $wiersz;
-                break;
-            }
-        }
+        $osoba = (new OfferExpert())->person($idContactOferty, $this->idLang);
 
         if ($osoba === null) {
             return '';

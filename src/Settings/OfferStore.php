@@ -77,6 +77,9 @@ final class OfferStore
                 `pdf_token` VARCHAR(64) NOT NULL DEFAULT "",
                 `domain_email` TINYINT(1) UNSIGNED NOT NULL DEFAULT 0,
                 `newsletter` TINYINT(1) UNSIGNED NOT NULL DEFAULT 0,
+                -- Ekspert oferty: kontakt sklepu z modułu `quince_contacts`
+                -- (`OfferExpert`). Zero, gdy sklep nie ma tego modułu.
+                `id_contact` INT(11) UNSIGNED NOT NULL DEFAULT 0,
                 `ip` VARCHAR(45) NOT NULL DEFAULT "",
                 `date_add` DATETIME NOT NULL,
                 PRIMARY KEY (`id_offer`),

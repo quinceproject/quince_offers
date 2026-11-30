@@ -20,6 +20,7 @@ use ApiPlatform\State\ProviderInterface;
 use Currency;
 use Link;
 use Quince\Offers\ApiPlatform\Resources\Offer;
+use Quince\Offers\Service\OfferExpert;
 use Quince\Offers\Service\OfferReader;
 use Symfony\Component\HttpFoundation\RequestStack;
 
@@ -114,6 +115,7 @@ final class OfferProvider implements ProviderInterface
             ],
             $this->offers->items($idOffer)
         );
+        $wynik->expert = (new OfferExpert())->forApi((int) ($row['id_contact'] ?? 0), $idLang);
         $wynik->totalNet = (float) $row['total_net'];
         $wynik->totalGross = (float) $row['total_gross'];
         $wynik->pdfUrl = (string) $row['pdf_file'] === '' ? '' : (new Link())->getModuleLink(

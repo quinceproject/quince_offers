@@ -28,7 +28,13 @@ the back office, and an outside system can read them through the Admin API.
 - **The PDF.** Shop details from the PrestaShop settings, the items with net and gross
   prices, a QR code that opens the product (with UTM tags carrying the quote number)
   and a contact block. With Quince Contacts installed, the contact block shows the
-  first active contact person instead of the shop details.
+  quote's expert instead of the shop details.
+- **The quote's expert.** With Quince Contacts installed, every quote gets one contact
+  person when it is issued. Each item has the expert of its product, the same one the
+  product page shows (the person assigned to the product's default category or a
+  category above it, otherwise the shop's default person). The quote goes to the
+  expert whose products add up to the highest net value in it; on a tie, to the one
+  whose product comes first. The PDF, the email and the Admin API show that person.
 - **Partner logos.** The shop adds a partner's domain and logo (JPG, PNG or WEBP, up
   to 1 MB). Every quote sent to an address at that domain carries the partner's logo.
 - **Copies and wording.** A hidden copy of every quote can go to chosen shop contacts
@@ -120,7 +126,7 @@ Three read-only endpoints on the PrestaShop Admin API, under the OAuth2 scope
 | Method | Path | Returns |
 |--------|------|---------|
 | `GET` | `/quince-offers/offers` | the quotes of a shop |
-| `GET` | `/quince-offers/offers/{id}` | one quote with its buyer and items |
+| `GET` | `/quince-offers/offers/{id}` | one quote with its buyer, expert and items |
 | `GET` | `/quince-offers/offers/{id}/pdf` | the PDF file of that quote |
 
 Quotes are read only; the API does not create or change them.
