@@ -163,6 +163,42 @@ class Quince_OffersSubmitModuleFrontController extends ModuleFrontController
                 ['token' => $oferta['pdf_token']]
             ),
             'items' => [],
+            // Kwoty i pozycje wystawionej oferty dla pomiaru konwersji: motyw
+            // przekazuje je do dataLayer. Bez danych kupującego, tylko produkty.
+            'quote' => $this->dlaPomiaru($oferta),
+        ];
+    }
+
+    /**
+     * Oferta w postaci dla pomiaru konwersji (dataLayer w motywie).
+     *
+     * Obie sumy, netto i brutto, bo to, którą liczyć, ustawia się po stronie
+     * narzędzia analitycznego, a nie w module.
+     *
+     * @param array<string,mixed> $oferta
+     *
+     * @return array<string,mixed>
+     */
+    private function dlaPomiaru(array $oferta): array
+    {
+        $pozycje = [];
+
+        foreach ($oferta['items'] ?? [] as $pozycja) {
+            $pozycje[] = [
+                'item_id' => (string) (int) $pozycja['id_product'],
+                'item_name' => (string) $pozycja['name'],
+                'quantity' => (int) $pozycja['quantity'],
+                'price_net' => round((float) $pozycja['price_net'], 2),
+                'price_gross' => round((float) $pozycja['price_gross'], 2),
+            ];
+        }
+
+        return [
+            'number' => (string) $oferta['number'],
+            'currency' => (string) (new Currency((int) $oferta['id_currency']))->iso_code,
+            'value_net' => round((float) $oferta['total_net'], 2),
+            'value_gross' => round((float) $oferta['total_gross'], 2),
+            'items' => $pozycje,
         ];
     }
 

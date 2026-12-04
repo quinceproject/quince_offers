@@ -4,6 +4,16 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.1] - 2026-12-04
+
+### Added
+
+- **Quote data for conversion tracking**: after a quote is sent, the answer to the
+  product page also carries `quote` with the number, the currency, the net and gross
+  totals and the items (product id, name, quantity, net and gross price). The Quince
+  theme passes it to the `dataLayer` as `pdfquote_form_success`. No customer data is
+  included.
+
 ## [0.6.0] - 2026-11-30
 
 ### Added
