@@ -129,7 +129,8 @@ Three read-only endpoints on the PrestaShop Admin API, under the OAuth2 scope
 | `GET` | `/quince-offers/offers/{id}` | one quote with its buyer, expert and items |
 | `GET` | `/quince-offers/offers/{id}/pdf` | the PDF file of that quote |
 
-Quotes are read only; the API does not create or change them.
+Quotes are read only; the API does not create or change them. The fields, the
+cursor for polling and the `quote.created` event are described in [API.md](API.md).
 
 ## Known limitations
 
