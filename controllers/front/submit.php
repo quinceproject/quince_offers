@@ -183,8 +183,9 @@ class Quince_OffersSubmitModuleFrontController extends ModuleFrontController
     }
 
     /**
-     * Parametry `generate_lead`: kwota oferty netto, waluta i produkty
-     * (główny to pozycja o najwyższej wartości).
+     * Parametry `generate_lead`: kwota oferty, waluta i produkty (główny to
+     * pozycja o najwyższej wartości). Brutto albo netto tak jak zamówienia
+     * w GA4 (ustawienie cen w zdarzeniach Quince Insight).
      *
      * @param array<string,mixed> $lead
      * @param array<string,mixed> $oferta
@@ -193,19 +194,20 @@ class Quince_OffersSubmitModuleFrontController extends ModuleFrontController
      */
     private function zdarzenieLeada(array $lead, array $oferta): array
     {
+        $brutto = Lead::pricesWithTax((int) $oferta['id_shop']);
         $produkty = [];
 
         foreach ($oferta['items'] ?? [] as $pozycja) {
             $produkty[] = [
                 'id' => (int) $pozycja['id_product'],
                 'name' => (string) $pozycja['name'],
-                'value' => (float) $pozycja['price_net'] * (int) $pozycja['quantity'],
+                'value' => (float) $pozycja[$brutto ? 'price_gross' : 'price_net'] * (int) $pozycja['quantity'],
             ];
         }
 
         return Lead::event(
             $lead,
-            (float) $oferta['total_net'],
+            (float) $oferta[$brutto ? 'total_gross' : 'total_net'],
             (string) (new Currency((int) $oferta['id_currency']))->iso_code,
             $produkty
         );

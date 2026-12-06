@@ -4,6 +4,15 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.1] - 2026-12-06
+
+### Changed
+
+- The value in `generate_lead` after a quote (the total and the product values used to
+  pick the main product) follows the price setting of the Quince Insight events (with or
+  without tax), so leads and orders in GA4 use the same kind of amount. With tax when
+  Insight is not installed or the setting was never changed, as in Insight.
+
 ## [0.7.0] - 2026-12-06
 
 ### Added
