@@ -135,6 +135,7 @@ The list returns an array of the same objects.
 | `items[].discount` | the net difference between the two prices. A convenience field: the reading system can compute the discount itself from the two prices |
 | `expert` | the shop's person who handles the quote, from [Quince Contacts](https://github.com/quinceproject/quince_contacts), chosen when the quote was issued: the expert of the products with the highest net value in it. `contactId` `0` means none: the shop has no Quince Contacts, or the quote was issued before 0.6.0. `email` is the address of the shop contact, which lets the reading system assign the quote to an employee |
 | `pdfUrl` | the shop's own link to the file, with a key. Empty when the file could not be built. For a guest's quote the key is enough; for a signed-in customer's quote the link also needs that customer's session in the shop. Use section 4 to fetch the file without a session |
+| `lead` | lead data for a CRM reporting to GA4, since 0.7.0; `null` for quotes issued before. `source` and `formType` are `offer`; `pageUrl` is the page the quote was sent from. The fields are described in [Quince Contacts API.md, section 5](https://github.com/quinceproject/quince_contacts/blob/main/API.md#5-the-lead-object), the shape is the same in both modules |
 
 ---
 

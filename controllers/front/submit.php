@@ -13,6 +13,7 @@ if (!defined('_PS_VERSION_')) {
     exit;
 }
 
+use Quince\Offers\Lead\Lead;
 use Quince\Offers\Service\OfferList;
 use Quince\Offers\Service\OfferMailer;
 use Quince\Offers\Service\OfferMaker;
@@ -141,6 +142,18 @@ class Quince_OffersSubmitModuleFrontController extends ModuleFrontController
             );
         }
 
+        // Lead dla CRM-u (Admin API, `GET /quince-offers/offers`). Strona to
+        // adres, z którego klient wysłał szufladę (tylko adres tego sklepu).
+        $lead = Lead::capture('offer', 'offer', $this->strona((string) Tools::getValue('page_url')));
+        Db::getInstance()->update(
+            OfferStore::TABLE,
+            [
+                'lead_uuid' => pSQL((string) $lead['uuid']),
+                'lead' => pSQL(Lead::toJson($lead), true),
+            ],
+            'id_offer = ' . (int) $oferta['id_offer']
+        );
+
         $wyslany = (new OfferMailer($ustawienia))->send($oferta);
         $limit?->accept($kluczOdbiorcy, 'recipient');
 
@@ -163,43 +176,65 @@ class Quince_OffersSubmitModuleFrontController extends ModuleFrontController
                 ['token' => $oferta['pdf_token']]
             ),
             'items' => [],
-            // Kwoty i pozycje wystawionej oferty dla pomiaru konwersji: motyw
-            // przekazuje je do dataLayer. Bez danych kupującego, tylko produkty.
-            'quote' => $this->dlaPomiaru($oferta),
+            // Parametry zdarzenia `generate_lead`: motyw wkłada je do dataLayer.
+            // Bez danych kupującego.
+            'lead_event' => $this->zdarzenieLeada($lead, $oferta),
         ];
     }
 
     /**
-     * Oferta w postaci dla pomiaru konwersji (dataLayer w motywie).
+     * Parametry `generate_lead`: kwota oferty netto, waluta i produkty
+     * (główny to pozycja o najwyższej wartości).
      *
-     * Obie sumy, netto i brutto, bo to, którą liczyć, ustawia się po stronie
-     * narzędzia analitycznego, a nie w module.
-     *
+     * @param array<string,mixed> $lead
      * @param array<string,mixed> $oferta
      *
      * @return array<string,mixed>
      */
-    private function dlaPomiaru(array $oferta): array
+    private function zdarzenieLeada(array $lead, array $oferta): array
     {
-        $pozycje = [];
+        $produkty = [];
 
         foreach ($oferta['items'] ?? [] as $pozycja) {
-            $pozycje[] = [
-                'item_id' => (string) (int) $pozycja['id_product'],
-                'item_name' => (string) $pozycja['name'],
-                'quantity' => (int) $pozycja['quantity'],
-                'price_net' => round((float) $pozycja['price_net'], 2),
-                'price_gross' => round((float) $pozycja['price_gross'], 2),
+            $produkty[] = [
+                'id' => (int) $pozycja['id_product'],
+                'name' => (string) $pozycja['name'],
+                'value' => (float) $pozycja['price_net'] * (int) $pozycja['quantity'],
             ];
         }
 
-        return [
-            'number' => (string) $oferta['number'],
-            'currency' => (string) (new Currency((int) $oferta['id_currency']))->iso_code,
-            'value_net' => round((float) $oferta['total_net'], 2),
-            'value_gross' => round((float) $oferta['total_gross'], 2),
-            'items' => $pozycje,
-        ];
+        return Lead::event(
+            $lead,
+            (float) $oferta['total_net'],
+            (string) (new Currency((int) $oferta['id_currency']))->iso_code,
+            $produkty
+        );
+    }
+
+    /**
+     * Adres strony, z której klient wysłał ofertę. Tylko adres tego sklepu;
+     * obcy albo pusty daje stronę główną (ten sam warunek co w quince_contacts).
+     */
+    private function strona(string $adres): string
+    {
+        $adres = mb_substr(trim($adres), 0, 512);
+        // Domena sklepu bywa zapisana z portem (`localhost:8891`), więc host
+        // porównujemy razem z portem, gdy adres go ma.
+        $port = parse_url($adres, PHP_URL_PORT);
+        $host = strtolower((string) parse_url($adres, PHP_URL_HOST)) . ($port ? ':' . $port : '');
+        $schemat = strtolower((string) parse_url($adres, PHP_URL_SCHEME));
+        $sklep = array_filter([
+            strtolower((string) Configuration::get('PS_SHOP_DOMAIN')),
+            strtolower((string) Configuration::get('PS_SHOP_DOMAIN_SSL')),
+            strtolower((string) $this->context->shop->domain),
+            strtolower((string) $this->context->shop->domain_ssl),
+        ]);
+
+        if ($host !== '' && in_array($schemat, ['http', 'https'], true) && in_array($host, $sklep, true)) {
+            return $adres;
+        }
+
+        return $this->context->link->getPageLink('index', true);
     }
 
     /**

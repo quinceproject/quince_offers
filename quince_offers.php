@@ -34,7 +34,7 @@ class Quince_Offers extends Module
     {
         $this->name = 'quince_offers';
         $this->tab = 'front_office_features';
-        $this->version = '0.6.1';
+        $this->version = '0.7.0';
         $this->author = 'Quince Project';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = ['min' => '9.2.0', 'max' => '9.99.99'];
@@ -84,7 +84,21 @@ class Quince_Offers extends Module
 
         (new OfferSettings())->installDefaults();
 
-        return $this->registerHook(['actionQuinceRegisterFeature', self::HOOK_OFFER]);
+        return $this->registerHook(['actionQuinceRegisterFeature', self::HOOK_OFFER, 'actionFrontControllerSetMedia']);
+    }
+
+    /**
+     * Identyfikator strumienia GA4 dla skryptu formularzy (ten sam zapis co
+     * w quince_contacts; moduły działają też osobno). Skrypt motywu pobiera
+     * nim identyfikatory odwiedzającego i dosyła je z ofertą jako dane leada.
+     */
+    public function hookActionFrontControllerSetMedia(): void
+    {
+        $id = \Quince\Offers\Lead\Lead::measurementId();
+
+        if ($id !== null) {
+            Media::addJsDef(['quinceLead' => ['measurementId' => $id]]);
+        }
     }
 
     /**

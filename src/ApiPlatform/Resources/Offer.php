@@ -167,4 +167,13 @@ class Offer
      * Bez sesji plik oddaje operacja `/quince-offers/offers/{id}/pdf`.
      */
     public string $pdfUrl = '';
+
+    /**
+     * Lead dla CRM-u i GA4 (od 0.7.0): `uuid`, `source`, `formType`, `pageUrl`,
+     * `submittedAt`, `analyticsConsent`, `ga` (`measurementId`, `clientId`,
+     * `sessionId`; null bez zgody analitycznej). Null przy ofertach sprzed 0.7.0.
+     *
+     * @var array<string,mixed>|null
+     */
+    public ?array $lead = null;
 }

@@ -80,6 +80,10 @@ final class OfferStore
                 -- Ekspert oferty: kontakt sklepu z modułu `quince_contacts`
                 -- (`OfferExpert`). Zero, gdy sklep nie ma tego modułu.
                 `id_contact` INT(11) UNSIGNED NOT NULL DEFAULT 0,
+                -- Lead dla CRM-u i GA4 (`Quince\Offers\Lead\Lead`), od 0.7.0.
+                -- Pusty przy ofertach wystawionych wcześniej.
+                `lead_uuid` CHAR(36) NULL DEFAULT NULL,
+                `lead` TEXT NULL,
                 `ip` VARCHAR(45) NOT NULL DEFAULT "",
                 `date_add` DATETIME NOT NULL,
                 PRIMARY KEY (`id_offer`),

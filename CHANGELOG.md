@@ -4,6 +4,23 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0] - 2026-12-06
+
+### Added
+
+- **Leads for a CRM and GA4.** Every quote is saved with a `lead` object (lead id, page,
+  analytics consent, GA4 client and session ids), returned in `/quince-offers/offers`.
+  The shape is the same as in Quince Contacts.
+- **`generate_lead` on the page.** After a quote is sent, the reply carries the
+  parameters of a `generate_lead` event: lead id, the net total and currency, the main
+  product (highest value), the product ids and their count. The Quince theme puts it in
+  the dataLayer.
+
+### Removed
+
+- The `quote` block in the reply after sending (amounts and items for the
+  `pdfquote_form_success` event). The theme no longer sends that event.
+
 ## [0.6.1] - 2026-12-04
 
 ### Added

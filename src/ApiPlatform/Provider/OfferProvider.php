@@ -20,6 +20,7 @@ use ApiPlatform\State\ProviderInterface;
 use Currency;
 use Link;
 use Quince\Offers\ApiPlatform\Resources\Offer;
+use Quince\Offers\Lead\Lead;
 use Quince\Offers\Service\OfferExpert;
 use Quince\Offers\Service\OfferReader;
 use Symfony\Component\HttpFoundation\RequestStack;
@@ -126,6 +127,7 @@ final class OfferProvider implements ProviderInterface
             $idLang,
             $idShop
         );
+        $wynik->lead = Lead::fromJson(isset($row['lead']) ? (string) $row['lead'] : null);
 
         return $wynik;
     }
