@@ -129,8 +129,10 @@ Three read-only endpoints on the PrestaShop Admin API, under the OAuth2 scope
 | `GET` | `/quince-offers/offers/{id}` | one quote with its buyer, expert and items |
 | `GET` | `/quince-offers/offers/{id}/pdf` | the PDF file of that quote |
 
-Quotes are read only; the API does not create or change them. The fields, the
-cursor for polling and the `quote.created` event are described in [API.md](API.md).
+Quotes are read only; the API does not create or change them. Each quote carries the
+customer's language and lead data (GA4 client and session ids, analytics consent) for
+a CRM reporting lead stages to GA4. The fields, the cursor for polling and the
+`quote.created` event are described in [API.md](API.md).
 
 ## Known limitations
 
