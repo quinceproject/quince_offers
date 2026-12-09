@@ -88,8 +88,12 @@ final class PdfGenerator
             }
         });
 
+        // Pełny klucz oferty (128 bitów) w nazwie: numery ofert idą po kolei,
+        // a katalog w `var/` chroni tylko konfiguracja serwera (OpenLiteSpeed
+        // pomija `Deny` z `.htaccess`). Do pobrania sklep, panel i API podają
+        // czytelną nazwę z numeru, więc tej nikt nie widzi.
         $nazwa = 'quote-' . preg_replace('/[^0-9a-zA-Z]+/', '-', (string) $oferta['number']) . '-'
-            . substr((string) $oferta['pdf_token'], 0, 8) . '.pdf';
+            . preg_replace('/[^0-9a-f]/', '', (string) $oferta['pdf_token']) . '.pdf';
 
         try {
             $pdf = new \Mpdf\Mpdf([

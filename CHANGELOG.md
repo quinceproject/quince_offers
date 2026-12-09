@@ -4,6 +4,20 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.2] - 2026-12-09
+
+### Security
+
+- **Recipient limit counts one mailbox once**: `name+tag@` and dots in Gmail addresses
+  no longer get a fresh limit. Before, `jan+1@`, `jan+2@` and so on each allowed three
+  more quote mails to the same mailbox.
+- **Quote PDF file names carry the full offer key**: 32 random characters instead of 8.
+  Quote numbers go in sequence and the files sit in `var/`, which only the server
+  configuration protects (OpenLiteSpeed ignores `Deny` in `.htaccess`). The update
+  renames the files saved before, also those left without an offer. Downloads keep the
+  readable name with the quote number. The update script is `upgrade-0.7.2.php`, so
+  this release must be 0.7.2.
+
 ## [0.7.1] - 2026-12-06
 
 ### Changed
