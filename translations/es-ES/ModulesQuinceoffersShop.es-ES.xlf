@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="es-ES" datatype="plaintext" original="ModulesQuinceoffersShop">
+    <body>
+
+      <trans-unit id="quince.offers.shop.remove">
+        <source>Remove from the quote list</source>
+        <target>Eliminar de la lista de presupuesto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.msg-email">
+        <source>Enter your email address.</source>
+        <target>Introduzca su dirección de e-mail.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.msg-sent">
+        <source>The quote has been sent. Its number is</source>
+        <target>Se ha enviado el presupuesto. Su número es</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.msg-failure">
+        <source>The quote could not be sent. Please try again in a moment.</source>
+        <target>No se ha podido enviar el presupuesto. Inténtelo de nuevo dentro de un momento.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.trigger">
+        <source>Download a quote</source>
+        <target>Descargar un presupuesto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.heading">
+        <source>Ask for a PDF quote</source>
+        <target>Solicite un presupuesto en PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.lead">
+        <source>Leave your email address and we will send you a detailed quote in PDF, with net prices, delivery time and warranty terms.</source>
+        <target>Déjenos su dirección de e-mail y le enviaremos un presupuesto detallado en PDF, con precios netos, plazo de entrega y condiciones de garantía.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.list">
+        <source>Quote list</source>
+        <target>Lista de presupuesto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.email">
+        <source>Your email address</source>
+        <target>Su dirección de e-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.name">
+        <source>Name or company</source>
+        <target>Nombre o empresa</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.phone">
+        <source>Phone (optional)</source>
+        <target>Teléfono (opcional)</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.newsletter">
+        <source>Sign me up for the newsletter</source>
+        <target>Quiero suscribirme al boletín</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.done-title">
+        <source>The quote is on its way</source>
+        <target>El presupuesto está en camino</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.done-sent-to">
+        <source>We have sent it to</source>
+        <target>Lo hemos enviado a</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.download">
+        <source>Download the PDF</source>
+        <target>Descargar el PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.keep-number">
+        <source>Keep the number and quote it when you get back to us.</source>
+        <target>Guarde el número e indíquelo cuando vuelva a contactar con nosotros.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.send">
+        <source>Send the quote</source>
+        <target>Enviar el presupuesto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.add">
+        <source>Add to the quote list</source>
+        <target>Añadir a la lista de presupuesto</target>
+      </trans-unit>
+
+      <!-- Mail z ofertą (OfferMailLayout) -->
+      <trans-unit id="quince.offers.shop.mail.number">
+        <source>Offer number</source>
+        <target>Número de presupuesto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.valid">
+        <source>Valid until</source>
+        <target>Válido hasta</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.total">
+        <source>Total</source>
+        <target>Total</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.items">
+        <source>Items</source>
+        <target>Artículos</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.sku">
+        <source>SKU</source>
+        <target>SKU</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.pcs">
+        <source>pcs</source>
+        <target>uds.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.net">
+        <source>net</source>
+        <target>neto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.gross">
+        <source>gross</source>
+        <target>bruto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.pdf">
+        <source>Download the offer (PDF)</source>
+        <target>Descargar el presupuesto (PDF)</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.attached">
+        <source>The full offer in PDF is also attached to this message.</source>
+        <target>El presupuesto completo en PDF también va adjunto a este mensaje.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.shop.mail.expert">
+        <source>Questions? Talk to us</source>
+        <target>¿Tiene preguntas? Hable con nosotros</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

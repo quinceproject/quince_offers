@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lt-LT" datatype="plaintext" original="ModulesQuinceoffersAdmin">
+    <body>
+
+      <trans-unit id="quince.offers.name">
+        <source>Quince offers</source>
+        <target>Quince: pasiūlymai</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.desc">
+        <source>Sends a PDF quote for the products a customer picks, with its own number and a copy kept in the shop.</source>
+        <target>Siunčia PDF komercinį pasiūlymą klientui pasirinktiems produktams, su atskiru numeriu ir parduotuvėje išsaugota kopija.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.uninstall">
+        <source>Uninstall the module? The quote log, the numbering and the generated PDF files will be removed.</source>
+        <target>Pašalinti modulį? Pasiūlymų žurnalas, numeracija ir sugeneruoti PDF failai bus ištrinti.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.label">
+        <source>Offers</source>
+        <target>Pasiūlymai</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.saved">
+        <source>Settings saved.</source>
+        <target>Nustatymai išsaugoti.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.offers.log.issued-total">
+        <source>Quotes issued</source>
+        <target>Išrašyti pasiūlymai</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.this-month">
+        <source>This month</source>
+        <target>Šį mėnesį</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.net-month">
+        <source>Net value this month</source>
+        <target>Vertė be PVM šį mėnesį</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.search">
+        <source>Quote or customer</source>
+        <target>Pasiūlymas arba klientas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.search-placeholder">
+        <source>Number, email or company</source>
+        <target>Numeris, el. paštas arba įmonė</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.from">
+        <source>From</source>
+        <target>Nuo</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.to">
+        <source>To</source>
+        <target>Iki</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.filter">
+        <source>Filter</source>
+        <target>Filtruoti</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.clear">
+        <source>Clear</source>
+        <target>Išvalyti</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.number">
+        <source>Number</source>
+        <target>Numeris</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.issued">
+        <source>Issued</source>
+        <target>Išrašymo data</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.customer">
+        <source>Customer</source>
+        <target>Klientas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.items">
+        <source>Items</source>
+        <target>Prekės</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.net">
+        <source>Net</source>
+        <target>Be PVM</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.shop">
+        <source>Shop</source>
+        <target>Parduotuvė</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.file">
+        <source>File</source>
+        <target>Failas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.signed-in">
+        <source>signed in customer</source>
+        <target>prisijungęs klientas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.guest">
+        <source>guest</source>
+        <target>svečias</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.pdf">
+        <source>PDF</source>
+        <target>PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.build">
+        <source>Build</source>
+        <target>Sugeneruoti</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.show-items">
+        <source>Show the items</source>
+        <target>Rodyti prekes</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.product">
+        <source>Product</source>
+        <target>Produktas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.reference">
+        <source>Reference</source>
+        <target>Kodas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.quantity">
+        <source>Quantity</source>
+        <target>Kiekis</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.gross">
+        <source>Gross</source>
+        <target>Su PVM</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.vat">
+        <source>VAT</source>
+        <target>VAT</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.valid-until">
+        <source>Valid until</source>
+        <target>Galioja iki</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.ip">
+        <source>IP</source>
+        <target>IP</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.newsletter">
+        <source>signed up for the newsletter</source>
+        <target>užsiprenumeravo naujienlaiškį</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.no-match">
+        <source>No quote matches the filter.</source>
+        <target>Nė vienas pasiūlymas neatitinka filtro.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.empty">
+        <source>No quote has been issued yet. The first one appears here the moment a customer asks for it.</source>
+        <target>Dar neišrašytas nė vienas pasiūlymas. Pirmasis atsiras čia, kai tik klientas jo paprašys.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.pagination">
+        <source>Page %page% of %pages%, %total% quotes</source>
+        <target>Puslapis %page% iš %pages%, pasiūlymų iš viso: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.total">
+        <source>%total% quotes</source>
+        <target>Pasiūlymų iš viso: %total%</target>
+      </trans-unit>
+
+      <trans-unit id="quince.offers.logos.intro">
+        <source>A quote for a partner carries their logo. The shop picks it by the domain of the email address the customer types in, so nobody has to choose anything when sending.</source>
+        <target>Pasiūlyme partneriui yra jo logotipas. Parduotuvė jį parenka pagal kliento įvesto el. pašto adreso domeną, todėl siunčiant niekam nieko nereikia rinktis.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.add-title">
+        <source>Add a partner</source>
+        <target>Pridėti partnerį</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.add-desc">
+        <source>The domain without www, for example partner.com. Every address at that domain gets this logo on the quote.</source>
+        <target>Domenas be www, pavyzdžiui, partner.com. Kiekvienas šio domeno adresas pasiūlyme gaus šį logotipą.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.domain">
+        <source>Domain</source>
+        <target>Domenas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.logo">
+        <source>Logo</source>
+        <target>Logo</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.no-file">
+        <source>No file chosen</source>
+        <target>Failas nepasirinktas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.formats">
+        <source>JPG, PNG or WEBP, up to 1 MB.</source>
+        <target>JPG, PNG arba WEBP, iki 1 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.choose-file">
+        <source>Choose a file</source>
+        <target>Pasirinkite failą</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.add">
+        <source>Add the partner</source>
+        <target>Pridėti partnerį</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.file-missing">
+        <source>file missing</source>
+        <target>failo nėra</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.remove">
+        <source>Remove the partner</source>
+        <target>Pašalinti partnerį</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.empty">
+        <source>No partner yet. Quotes carry the shop name until you add one.</source>
+        <target>Partnerių dar nėra. Kol jo nepridėsite, pasiūlymuose bus parduotuvės pavadinimas.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.offers.settings.save">
+        <source>Save changes</source>
+        <target>Išsaugoti pakeitimus</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.numbering">
+        <source>Numbering and validity</source>
+        <target>Numeracija ir galiojimas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.numbering-desc">
+        <source>Every shop counts its quotes on its own and starts from one each month. The number goes on the PDF and into the email.</source>
+        <target>Kiekviena parduotuvė savo pasiūlymus numeruoja atskirai ir kiekvieną mėnesį pradeda nuo vieneto. Numeris įrašomas į PDF failą ir el. laišką.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.prefix">
+        <source>Number prefix</source>
+        <target>Numerio priešdėlis</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.prefix-hint">
+        <source>The first part of the number, before the year and the month, for example OF/2026/09/0001.</source>
+        <target>Pirmoji numerio dalis prieš metus ir mėnesį, pavyzdžiui, OF/2026/09/0001.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.validity">
+        <source>Valid for</source>
+        <target>Pasiūlymo galiojimas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.validity-hint">
+        <source>Days counted from the day the quote is issued. The date goes on the PDF and into the email.</source>
+        <target>Dienų skaičius nuo pasiūlymo išrašymo dienos. Galiojimo data įrašoma į PDF failą ir el. laišką.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.reply">
+        <source>Answers go to</source>
+        <target>Atsakymai siunčiami</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.reply-hint">
+        <source>Where the reply from the customer lands. The quote itself always goes out from the shop address, the one the outgoing mail is set up for; another sender address would end up in spam. The list holds the shop address and the contacts from Shop → Contacts.</source>
+        <target>Kur pateks kliento atsakymas. Pats pasiūlymas visada siunčiamas iš parduotuvės adreso, to, kuriam sukonfigūruotas siunčiamasis paštas; kitas siuntėjo adresas patektų į šlamštą. Sąraše yra parduotuvės adresas ir kontaktai iš skilties Parduotuvė → Kontaktai.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.reply-none">
+        <source>Nobody, the customer only</source>
+        <target>Niekam, tik klientui</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.selected">
+        <source>selected</source>
+        <target>iš sąrašo</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.bcc">
+        <source>Send a copy to</source>
+        <target>Siųsti kopiją</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.bcc-hint">
+        <source>Who gets a hidden copy of every quote. The list holds the contacts from Shop → Contacts; an address added there shows up here on its own.</source>
+        <target>Kas gauna kiekvieno pasiūlymo slaptąją kopiją. Sąraše yra kontaktai iš skilties Parduotuvė → Kontaktai; ten pridėtas adresas čia atsiras savaime.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.texts">
+        <source>Texts the customer reads</source>
+        <target>Tekstai, kuriuos skaito klientas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.texts-desc">
+        <source>Each text has its own wording per language, so a shop selling in two languages does not send one of them the sentence written for the other.</source>
+        <target>Kiekvienas tekstas turi atskirą formuluotę kiekvienai kalbai, todėl dviem kalbomis prekiaujanti parduotuvė vienos kalbos klientams nesiųs sakinio, parašyto kitai.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.subject">
+        <source>Email subject</source>
+        <target>El. laiško tema</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.subject-hint">
+        <source>What the customer sees in the inbox before opening anything. You can put {offer_number}, {shop_name}, {valid_until} and {customer_name} in it; leave it empty to send the shop name and the number.</source>
+        <target>Tai, ką klientas mato pašto dėžutėje dar nieko neatidaręs. Galite naudoti {offer_number}, {shop_name}, {valid_until} ir {customer_name}; palikite tuščią, ir tema bus parduotuvės pavadinimas bei numeris.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.body">
+        <source>Email message</source>
+        <target>El. laiško tekstas</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.body-hint">
+        <source>The sentence in the email the quote is attached to.</source>
+        <target>Sakinys el. laiške, prie kurio pridedamas pasiūlymas.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.pdf-header">
+        <source>PDF heading</source>
+        <target>PDF antraštė</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.pdf-header-hint">
+        <source>Stands at the top of the first page, next to the number.</source>
+        <target>Rodoma pirmojo puslapio viršuje, šalia numerio.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.pdf-footer">
+        <source>PDF footer</source>
+        <target>PDF poraštė</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.pdf-footer-hint">
+        <source>One line at the bottom of every page.</source>
+        <target>Viena eilutė kiekvieno puslapio apačioje.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.note">
+        <source>Legal note</source>
+        <target>Teisinė pastaba</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.note-hint">
+        <source>The paragraph saying what the quote is and is not, printed under the prices.</source>
+        <target>Pastraipa, paaiškinanti, kas yra pasiūlymas ir kas juo nėra, spausdinama po kainomis.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.offers.msg.file-gone">
+        <source>The file is gone. Build it again.</source>
+        <target>Failo nebėra. Sugeneruokite jį iš naujo.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Neteisingas saugos raktas, bandykite dar kartą.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.build-failed">
+        <source>The file could not be built.</source>
+        <target>Nepavyko sugeneruoti failo.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.build-ok">
+        <source>The file is ready.</source>
+        <target>Failas paruoštas.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.logo-saved">
+        <source>Partner logo saved.</source>
+        <target>Partnerio logotipas išsaugotas.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.logo-failed">
+        <source>The logo could not be saved. Check the domain and the file: JPG, PNG or WEBP, up to 1 MB.</source>
+        <target>Nepavyko išsaugoti logotipo. Patikrinkite domeną ir failą: JPG, PNG arba WEBP, iki 1 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.logo-removed">
+        <source>Partner logo removed.</source>
+        <target>Partnerio logotipas pašalintas.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

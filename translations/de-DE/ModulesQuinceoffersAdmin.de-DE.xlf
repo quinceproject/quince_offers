@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="de-DE" datatype="plaintext" original="ModulesQuinceoffersAdmin">
+    <body>
+
+      <trans-unit id="quince.offers.name">
+        <source>Quince offers</source>
+        <target>Quince: Angebote</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.desc">
+        <source>Sends a PDF quote for the products a customer picks, with its own number and a copy kept in the shop.</source>
+        <target>Versendet ein PDF-Angebot für die vom Kunden ausgewählten Produkte, mit eigener Nummer und einer im Shop gespeicherten Kopie.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.uninstall">
+        <source>Uninstall the module? The quote log, the numbering and the generated PDF files will be removed.</source>
+        <target>Modul deinstallieren? Das Angebotsprotokoll, die Nummerierung und die erzeugten PDF-Dateien werden gelöscht.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.label">
+        <source>Offers</source>
+        <target>Angebote</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.saved">
+        <source>Settings saved.</source>
+        <target>Einstellungen gespeichert.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.offers.log.issued-total">
+        <source>Quotes issued</source>
+        <target>Ausgestellte Angebote</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.this-month">
+        <source>This month</source>
+        <target>Diesen Monat</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.net-month">
+        <source>Net value this month</source>
+        <target>Nettowert diesen Monat</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.search">
+        <source>Quote or customer</source>
+        <target>Angebot oder Kunde</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.search-placeholder">
+        <source>Number, email or company</source>
+        <target>Nummer, E-Mail oder Firma</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.from">
+        <source>From</source>
+        <target>Von</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.to">
+        <source>To</source>
+        <target>Bis</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.filter">
+        <source>Filter</source>
+        <target>Filtern</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.clear">
+        <source>Clear</source>
+        <target>Zurücksetzen</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.number">
+        <source>Number</source>
+        <target>Nummer</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.issued">
+        <source>Issued</source>
+        <target>Ausstellungsdatum</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.customer">
+        <source>Customer</source>
+        <target>Kunde</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.items">
+        <source>Items</source>
+        <target>Positionen</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.net">
+        <source>Net</source>
+        <target>Netto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.shop">
+        <source>Shop</source>
+        <target>Shop</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.file">
+        <source>File</source>
+        <target>Datei</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.signed-in">
+        <source>signed in customer</source>
+        <target>angemeldeter Kunde</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.guest">
+        <source>guest</source>
+        <target>Gast</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.pdf">
+        <source>PDF</source>
+        <target>PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.build">
+        <source>Build</source>
+        <target>Erzeugen</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.show-items">
+        <source>Show the items</source>
+        <target>Positionen anzeigen</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.product">
+        <source>Product</source>
+        <target>Produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.reference">
+        <source>Reference</source>
+        <target>Artikelnummer</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.quantity">
+        <source>Quantity</source>
+        <target>Menge</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.gross">
+        <source>Gross</source>
+        <target>Brutto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.vat">
+        <source>VAT</source>
+        <target>VAT</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.valid-until">
+        <source>Valid until</source>
+        <target>Gültig bis</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.ip">
+        <source>IP</source>
+        <target>IP</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.newsletter">
+        <source>signed up for the newsletter</source>
+        <target>für den Newsletter angemeldet</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.no-match">
+        <source>No quote matches the filter.</source>
+        <target>Kein Angebot entspricht dem Filter.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.empty">
+        <source>No quote has been issued yet. The first one appears here the moment a customer asks for it.</source>
+        <target>Es wurde noch kein Angebot ausgestellt. Das erste erscheint hier, sobald ein Kunde es anfordert.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.pagination">
+        <source>Page %page% of %pages%, %total% quotes</source>
+        <target>Seite %page% von %pages%, Angebote insgesamt: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.log.total">
+        <source>%total% quotes</source>
+        <target>Angebote insgesamt: %total%</target>
+      </trans-unit>
+
+      <trans-unit id="quince.offers.logos.intro">
+        <source>A quote for a partner carries their logo. The shop picks it by the domain of the email address the customer types in, so nobody has to choose anything when sending.</source>
+        <target>Ein Angebot für einen Partner trägt dessen Logo. Der Shop wählt es anhand der Domain der E-Mail-Adresse, die der Kunde eingibt, sodass beim Versand niemand etwas auswählen muss.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.add-title">
+        <source>Add a partner</source>
+        <target>Partner hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.add-desc">
+        <source>The domain without www, for example partner.com. Every address at that domain gets this logo on the quote.</source>
+        <target>Die Domain ohne www, zum Beispiel partner.com. Jede Adresse dieser Domain erhält dieses Logo auf dem Angebot.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.domain">
+        <source>Domain</source>
+        <target>Domain</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.logo">
+        <source>Logo</source>
+        <target>Logo</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.no-file">
+        <source>No file chosen</source>
+        <target>Keine Datei ausgewählt</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.formats">
+        <source>JPG, PNG or WEBP, up to 1 MB.</source>
+        <target>JPG, PNG oder WEBP, bis 1 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.choose-file">
+        <source>Choose a file</source>
+        <target>Datei auswählen</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.add">
+        <source>Add the partner</source>
+        <target>Partner hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.file-missing">
+        <source>file missing</source>
+        <target>Datei fehlt</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.remove">
+        <source>Remove the partner</source>
+        <target>Partner entfernen</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.logos.empty">
+        <source>No partner yet. Quotes carry the shop name until you add one.</source>
+        <target>Noch kein Partner vorhanden. Bis Sie einen hinzufügen, tragen Angebote den Shopnamen.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.offers.settings.save">
+        <source>Save changes</source>
+        <target>Änderungen speichern</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.numbering">
+        <source>Numbering and validity</source>
+        <target>Nummerierung und Gültigkeit</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.numbering-desc">
+        <source>Every shop counts its quotes on its own and starts from one each month. The number goes on the PDF and into the email.</source>
+        <target>Jeder Shop nummeriert seine Angebote separat und beginnt jeden Monat wieder bei eins. Die Nummer erscheint in der PDF-Datei und in der E-Mail.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.prefix">
+        <source>Number prefix</source>
+        <target>Nummernpräfix</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.prefix-hint">
+        <source>The first part of the number, before the year and the month, for example OF/2026/09/0001.</source>
+        <target>Der erste Teil der Nummer, vor Jahr und Monat, zum Beispiel OF/2026/09/0001.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.validity">
+        <source>Valid for</source>
+        <target>Gültigkeit des Angebots</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.validity-hint">
+        <source>Days counted from the day the quote is issued. The date goes on the PDF and into the email.</source>
+        <target>Anzahl der Tage ab dem Ausstellungsdatum des Angebots. Das Gültigkeitsdatum erscheint in der PDF-Datei und in der E-Mail.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.reply">
+        <source>Answers go to</source>
+        <target>Antworten gehen an</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.reply-hint">
+        <source>Where the reply from the customer lands. The quote itself always goes out from the shop address, the one the outgoing mail is set up for; another sender address would end up in spam. The list holds the shop address and the contacts from Shop → Contacts.</source>
+        <target>Wohin die Antwort des Kunden geht. Das Angebot selbst wird immer von der Shopadresse versendet, für die der E-Mail-Versand eingerichtet ist; eine andere Absenderadresse würde im Spam landen. Die Liste enthält die Shopadresse und die Kontakte aus Shop-Parameter → Kontakt.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.reply-none">
+        <source>Nobody, the customer only</source>
+        <target>Niemand, nur der Kunde</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.selected">
+        <source>selected</source>
+        <target>aus der Liste</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.bcc">
+        <source>Send a copy to</source>
+        <target>Kopie senden an</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.bcc-hint">
+        <source>Who gets a hidden copy of every quote. The list holds the contacts from Shop → Contacts; an address added there shows up here on its own.</source>
+        <target>Wer eine Blindkopie jedes Angebots erhält. Die Liste enthält die Kontakte aus Shop-Parameter → Kontakt; eine dort hinzugefügte Adresse erscheint hier automatisch.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.texts">
+        <source>Texts the customer reads</source>
+        <target>Texte, die der Kunde liest</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.texts-desc">
+        <source>Each text has its own wording per language, so a shop selling in two languages does not send one of them the sentence written for the other.</source>
+        <target>Jeder Text hat für jede Sprache einen eigenen Wortlaut, sodass ein Shop, der in zwei Sprachen verkauft, den Kunden der einen Sprache nicht den Satz schickt, der für die andere geschrieben wurde.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.subject">
+        <source>Email subject</source>
+        <target>E-Mail-Betreff</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.subject-hint">
+        <source>What the customer sees in the inbox before opening anything. You can put {offer_number}, {shop_name}, {valid_until} and {customer_name} in it; leave it empty to send the shop name and the number.</source>
+        <target>Was der Kunde im Posteingang sieht, bevor er etwas öffnet. Sie können darin {offer_number}, {shop_name}, {valid_until} und {customer_name} verwenden; lassen Sie das Feld leer, enthält der Betreff den Shopnamen und die Nummer.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.body">
+        <source>Email message</source>
+        <target>E-Mail-Text</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.body-hint">
+        <source>The sentence in the email the quote is attached to.</source>
+        <target>Der Satz in der E-Mail, an die das Angebot angehängt ist.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.pdf-header">
+        <source>PDF heading</source>
+        <target>PDF-Überschrift</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.pdf-header-hint">
+        <source>Stands at the top of the first page, next to the number.</source>
+        <target>Steht oben auf der ersten Seite, neben der Nummer.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.pdf-footer">
+        <source>PDF footer</source>
+        <target>PDF-Fußzeile</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.pdf-footer-hint">
+        <source>One line at the bottom of every page.</source>
+        <target>Eine Zeile unten auf jeder Seite.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.note">
+        <source>Legal note</source>
+        <target>Rechtlicher Hinweis</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.settings.note-hint">
+        <source>The paragraph saying what the quote is and is not, printed under the prices.</source>
+        <target>Der Absatz, der erklärt, was das Angebot ist und was nicht, gedruckt unter den Preisen.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.offers.msg.file-gone">
+        <source>The file is gone. Build it again.</source>
+        <target>Die Datei ist nicht mehr vorhanden. Erzeugen Sie sie erneut.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Ungültiges Sicherheitstoken, bitte versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.build-failed">
+        <source>The file could not be built.</source>
+        <target>Die Datei konnte nicht erzeugt werden.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.build-ok">
+        <source>The file is ready.</source>
+        <target>Die Datei ist fertig.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.logo-saved">
+        <source>Partner logo saved.</source>
+        <target>Partnerlogo gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.logo-failed">
+        <source>The logo could not be saved. Check the domain and the file: JPG, PNG or WEBP, up to 1 MB.</source>
+        <target>Das Logo konnte nicht gespeichert werden. Prüfen Sie die Domain und die Datei: JPG, PNG oder WEBP, bis 1 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.msg.logo-removed">
+        <source>Partner logo removed.</source>
+        <target>Partnerlogo entfernt.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
