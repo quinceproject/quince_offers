@@ -336,6 +336,21 @@
         <target>Partnerlogo entfernt.</target>
       </trans-unit>
 
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="quince.offers.tab_settings">
+        <source>Settings</source>
+        <target>Einstellungen</target>
+      </trans-unit>
+      <!-- Zakładki modułu na pasku zakładek (OffersBaseController::tabs) -->
+      <trans-unit id="quince.offers.tab_log">
+        <source>Quote log</source>
+        <target>Angebotsprotokoll</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.tab_logos">
+        <source>Partner logos</source>
+        <target>Partnerlogos</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

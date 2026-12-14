@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="et-EE" datatype="plaintext" original="ModulesQuinceoffersPdf">
+    <body>
+
+      <!-- Plik PDF oferty (src/Service/PdfGenerator.php). Bez tego pliku oferta
+           złożona dla klienta polskiego miała wszystkie nagłówki po angielsku. -->
+
+      <!-- nagłówek dokumentu -->
+      <trans-unit id="quince.offers.pdf.quote">
+        <source>Quote</source>
+        <target>Hinnapakkumine</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.no">
+        <source>No.</source>
+        <target>Nr</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.issued">
+        <source>Issued</source>
+        <target>Väljastatud</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.valid_until">
+        <source>Valid until</source>
+        <target>Kehtib kuni</target>
+      </trans-unit>
+
+      <!-- produkt -->
+      <trans-unit id="quince.offers.pdf.net">
+        <source>net</source>
+        <target>neto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.gross">
+        <source>gross</source>
+        <target>bruto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.quantity">
+        <source>Quantity</source>
+        <target>Kogus</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.see_in_shop">
+        <source>See it in the shop</source>
+        <target>Vaata poes</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.description">
+        <source>Product description</source>
+        <target>Tootekirjeldus</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.specification">
+        <source>Technical specification</source>
+        <target>Tehniline kirjeldus</target>
+      </trans-unit>
+
+      <!-- tabela wariantów -->
+      <trans-unit id="quince.offers.pdf.variants">
+        <source>Variants</source>
+        <target>Variandid</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.variant">
+        <source>Variant</source>
+        <target>Variant</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.reference">
+        <source>Reference</source>
+        <target>Tootekood</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.price_change">
+        <source>Price change</source>
+        <target>Hinnamuutus</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.net_col">
+        <source>Net</source>
+        <target>Neto</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.gross_col">
+        <source>Gross</source>
+        <target>Bruto</target>
+      </trans-unit>
+
+      <!-- kontakt -->
+      <trans-unit id="quince.offers.pdf.contact">
+        <source>Questions? Talk to us</source>
+        <target>Küsimusi? Võtke meiega ühendust</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.pdf.scan">
+        <source>Scan to open the product</source>
+        <target>Skannige, et toode avada</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

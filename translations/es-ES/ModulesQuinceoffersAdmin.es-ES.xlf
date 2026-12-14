@@ -336,6 +336,21 @@
         <target>Logotipo del socio eliminado.</target>
       </trans-unit>
 
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="quince.offers.tab_settings">
+        <source>Settings</source>
+        <target>Configuración</target>
+      </trans-unit>
+      <!-- Zakładki modułu na pasku zakładek (OffersBaseController::tabs) -->
+      <trans-unit id="quince.offers.tab_log">
+        <source>Quote log</source>
+        <target>Registro de presupuestos</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.tab_logos">
+        <source>Partner logos</source>
+        <target>Logotipos de socios</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

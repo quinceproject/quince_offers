@@ -336,6 +336,21 @@
         <target>Logo del partner rimosso.</target>
       </trans-unit>
 
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="quince.offers.tab_settings">
+        <source>Settings</source>
+        <target>Impostazioni</target>
+      </trans-unit>
+      <!-- Zakładki modułu na pasku zakładek (OffersBaseController::tabs) -->
+      <trans-unit id="quince.offers.tab_log">
+        <source>Quote log</source>
+        <target>Registro dei preventivi</target>
+      </trans-unit>
+      <trans-unit id="quince.offers.tab_logos">
+        <source>Partner logos</source>
+        <target>Loghi dei partner</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

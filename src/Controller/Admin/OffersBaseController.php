@@ -48,7 +48,7 @@ abstract class OffersBaseController extends QuinceController
     protected function chrome(string $route): array
     {
         return [
-            'layoutTitle' => 'Offers',
+            'layoutTitle' => $this->trans('Offers', self::DOMENA),
             'layoutTitleDomain' => self::DOMENA,
             'quinceTabs' => $this->tabs(),
             'quinceTabsDomain' => self::DOMENA,
